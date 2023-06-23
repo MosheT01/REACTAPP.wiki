@@ -10,5 +10,5 @@
   * [Risk Assesment](https://github.com/MosheT01/REACTAPP/wiki/Risk-assesment)
   * Use Case Templates
     > [Send Messege](https://github.com/MosheT01/REACTAPP/wiki/Send-Messege)<br>
-    > [Show Activities](https://github.com/nitzanmr/react_app_comunity_service/wiki/Show-Activities)<br>
+    > [Show Activities](https://github.com/MosheT01/REACTAPP/wiki/Show-Activities)<br>
     > [Volunter Signup](https://github.com/nitzanmr/react_app_comunity_service/wiki/Volunteers-Sign-Up)
